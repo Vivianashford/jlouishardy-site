@@ -188,14 +188,14 @@ p + p{margin-top:18px}
 
 /* ---------- the book ---------- */
 #book .col{max-width:none}
-.book-lay{display:grid;grid-template-columns:minmax(0,1fr) 286px;grid-template-rows:auto 1fr;gap:0 60px;align-items:start}
-.book-words{grid-column:1;grid-row:1}
-.book-cta{grid-column:1;grid-row:2}
-figure.book-cover{grid-column:2;grid-row:1 / span 2;margin:8px 0 0}
-figure.book-cover img{width:100%;height:auto}
-figure.book-open{margin:58px 0 0}
-figure.book-open img{width:100%;height:auto}
-figure.book-open figcaption{margin-top:14px;font-size:12.5px;color:var(--gray-text)}
+.book-head,.book-foot{max-width:600px;margin:0 auto;text-align:center}
+.book-head h2{margin-bottom:20px}
+.book-lede{font-size:18px;line-height:1.65;color:var(--ink)}
+figure.book-hero{max-width:980px;margin:52px auto 0}
+figure.book-hero img{display:block;width:100%;height:auto}
+figure.book-hero figcaption{margin-top:6px;text-align:center;font-size:13px;letter-spacing:.02em;color:var(--gray-text)}
+.book-foot{margin-top:44px;padding-top:40px;border-top:1px solid var(--line);max-width:520px}
+.book-foot p{color:var(--gray-text);font-size:16px;line-height:1.7;margin-bottom:30px}
 
 .close h2{max-width:14em}
 
@@ -229,11 +229,12 @@ footer a{white-space:nowrap;color:var(--gray-text)}
   main .col,footer .col{margin-left:0}
 }
 @media (max-width:860px){
-  .book-lay{grid-template-columns:1fr;grid-template-rows:auto auto auto}
-  .book-words{grid-row:1}
-  figure.book-cover{grid-column:1;grid-row:2;max-width:216px;margin:30px 0 0}
-  .book-cta{grid-row:3}
-  figure.book-open{margin-top:40px}
+  figure.book-hero{margin-top:36px}
+  .book-foot{margin-top:32px;padding-top:32px}
+}
+@media (max-width:720px){
+  figure.book-hero{margin-left:-12px;margin-right:-12px}
+  .book-lede{font-size:17px}
 }
 @media (max-width:720px){
   body{font-size:17px}
